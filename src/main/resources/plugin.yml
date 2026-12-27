@@ -1,0 +1,23 @@
+name: xFakeOp
+version: 1.0
+main: ru.xfakeop.xxx.XFakeOp
+api-version: 1.16
+author: InkVortexOff
+description: Специально для CoinsMC
+
+commands:
+  fakeop:
+    description: Фейковое сообщение о назначении оператора
+    usage: /fakeop <ник>
+    permission: xfakeop.use
+    permission-message: §cУ вас нет прав.
+  fakedeop:
+    description: Фейковое сообщение о снятии оператора
+    usage: /fakedeop <ник>
+    permission: xfakeop.use
+    permission-message: §cУ вас нет прав.
+
+permissions:
+  xfakeop.use:
+    description: Позволяет использовать /fakeop и /fakedeop
+    default: op
